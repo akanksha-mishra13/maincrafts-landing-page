@@ -1,38 +1,153 @@
-# MainCrafts Full Stack Internship - Task 1
-## Modern Responsive Landing Page
+# MainCrafts Full Stack Web Development Internship
 
-This repository contains my submission for **Task 1** of the MainCrafts Full Stack Web Development Internship. The goal of this task was to design and build a visually stunning, fully responsive landing page for a modern startup or product launch.
+This repository contains my submissions for the **MainCrafts Full Stack Web Development Internship**. Each task builds upon the previous one, gradually adding new features and functionality while following modern web development practices.
+
+---
 
 ## 🚀 Live Demo
-You can view the live deployment of this project here: 
-👉 **[https://akanksha-mishra13.github.io/maincrafts-landing-page/]**
+
+https://akanksha-mishra13.github.io/maincrafts-landing-page/
 
 ---
 
-## ✨ Features Implemented
+# 📋 Internship Tasks
 
-*   **Header & Navigation:** Includes a clean, sticky navigation bar with a smooth, CSS-driven dropdown menu under the "Services" link.
-*   **Hero Section:** A bold, eye-catching introduction zone featuring a vibrant linear gradient background, a compelling tagline, and an interactive Call-To-Action (CTA) button.
-*   **Features Section:** A modern 3-card grid highlighting core strengths (Blazing Fast, Fully Responsive, Ultra Scalable) utilizing sleek icon styling from FontAwesome.
-*   **Footer Block:** Clean closing section with copyright data and secondary structural links (Privacy Policy, Terms, Support).
-*   **Responsive Design:** Fully optimized with CSS Media Queries to look flawless across desktops, tablets, and mobile devices.
+## ✅ Task 1 – Responsive Landing Page
+
+### Objective
+Build a modern responsive landing page using HTML and CSS.
+
+### Features
+- Responsive Navigation Bar
+- Hero Section
+- Features Section
+- Footer
+- Responsive Design
+- Google Fonts
+- Font Awesome Icons
 
 ---
 
-## 🛠️ Tech Stack & Resources Used
+## ✅ Task 2 – Multi-Page Website
 
-*   **HTML5:** Semantic layout structure.
-*   **CSS3:** Flexbox layout, absolute positioning, custom hover transitions, and responsive media queries.
-*   **Google Fonts:** Clean, modern typography using the 'Poppins' font family.
-*   **FontAwesome:** High-quality vector icons for the feature cards.
+### Objective
+Convert the landing page into a multi-page website.
+
+### Features
+- Home Page
+- About Page
+- Contact Page
+- Navigation between pages
+- Contact Form
+- JavaScript Form Validation
+- Responsive Layout
 
 ---
 
-## 📂 Project Structure
+## ✅ Task 3 – JavaScript & LocalStorage
+
+### Objective
+Enhance the website with JavaScript interactivity.
+
+### Features
+- Client-side Form Validation
+- LocalStorage Integration
+- Save Contact Form Data
+- Display Saved Data
+- Dynamic Submissions Page
+
+---
+
+# 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- LocalStorage API
+- Google Fonts
+- Font Awesome
+
+---
+
+# 📂 Project Structure
 
 ```text
 maincrafts-landing-page/
 │
-├── index.html     # Core HTML structure and semantic layout
-├── style.css      # Custom modern styling, animations, and media queries
-└── README.md      # Project documentation and submission details
+├── index.html
+├── about.html
+├── contact.html
+├── submissions.html
+├── style.css
+├── script.js
+├── README.md
+```
+
+---
+
+# ✨ Features Overview
+
+### Home
+- Responsive landing page
+- Hero section
+- Feature cards
+
+### About
+- Company Introduction
+- Mission
+- Vision
+
+### Contact
+- Contact Form
+- JavaScript Validation
+- LocalStorage Saving
+
+### Submissions
+- Displays all saved form submissions
+- Reads data dynamically from LocalStorage
+
+---
+
+# ▶️ How to Run
+
+1. Clone this repository.
+
+```bash
+git clone https://github.com/akanksha-mishra13/maincrafts-landing-page.git
+```
+
+2. Open the project folder.
+
+3. Open `index.html` in your browser.
+
+4. Navigate through the website.
+
+5. Submit the contact form.
+
+6. View saved data on the **Submissions** page.
+
+---
+
+# 📚 Learning Outcomes
+
+Throughout this internship, I learned:
+
+- Semantic HTML5
+- CSS3 Styling
+- Responsive Web Design
+- Multi-page Website Development
+- JavaScript DOM Manipulation
+- Form Validation
+- Browser LocalStorage
+- Dynamic Content Rendering
+- Git & GitHub Workflow
+
+---
+
+# 👩‍💻 Author
+
+**Akanksha Mishra**
+
+B.Tech CSE Student
+
+Submitted as part of the **MainCrafts Full Stack Web Development Internship**.

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MainCrafts Technology | Submissions</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">M <span>MAINCRAFTS</span></div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="submissions.html">Submissions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Form Submissions</h1>
+            <p>All contact form submissions saved in your browser.</p>
+        </div>
+    </section>
+
+    <!-- Submissions Section -->
+
+    <section id="features">
+
+        <h2 class="section-title">Saved Submissions</h2>
+
+        <div id="submissionList" class="features-container">
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>&copy; 2026 MAINCRAFTS TECHNOLOGY. All rights reserved.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="submissions.html">Submissions</a>
+        </div>
+
+    </footer>
+
+    <script>
+
+        const submissions = JSON.parse(localStorage.getItem("submissions")) || [];
+
+        const container = document.getElementById("submissionList");
+
+        if (submissions.length === 0) {
+
+            container.innerHTML =
+                "<p>No submissions found.</p>";
+
+        } else {
+
+            submissions.forEach((data) => {
+
+                container.innerHTML += `
+
+                <div class="feature-card">
+
+                    <h3>${data.name}</h3>
+
+                    <p><strong>Email:</strong> ${data.email}</p>
+
+                    <p>${data.message}</p>
+
+                </div>
+
+                `;
+
+            });
+
+        }
+
+    </script>
+
+</body>
+
+</html>

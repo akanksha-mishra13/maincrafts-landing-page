@@ -1,35 +1,59 @@
 const form = document.getElementById("contactForm");
 
-form.addEventListener("submit", function (event) {
-    event.preventDefault();
+if (form) {
 
-    const name = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const message = document.getElementById("message").value.trim();
+    form.addEventListener("submit", function (event) {
 
-    if (name === "") {
-        alert("Please enter your name.");
-        return;
-    }
+        event.preventDefault();
 
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
 
-    if (email === "") {
-        alert("Please enter your email.");
-        return;
-    }
+        if (name === "") {
+            alert("Please enter your name.");
+            return;
+        }
 
-    if (!emailPattern.test(email)) {
-        alert("Please enter a valid email address.");
-        return;
-    }
+        if (email === "") {
+            alert("Please enter your email.");
+            return;
+        }
 
-    if (message === "") {
-        alert("Please enter your message.");
-        return;
-    }
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-    alert("Form submitted successfully!");
+        if (!emailPattern.test(email)) {
+            alert("Please enter a valid email address.");
+            return;
+        }
 
-    form.reset();
-});
+        if (message === "") {
+            alert("Please enter your message.");
+            return;
+        }
+
+        const submission = {
+            name: name,
+            email: email,
+            message: message
+        };
+
+        let submissions =
+            JSON.parse(localStorage.getItem("submissions")) || [];
+
+        submissions.push(submission);
+
+        localStorage.setItem(
+            "submissions",
+            JSON.stringify(submissions)
+        );
+
+        alert("Form submitted successfully!");
+
+        form.reset();
+
+        window.location.href = "submissions.html";
+
+    });
+
+}
