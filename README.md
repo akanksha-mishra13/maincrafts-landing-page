@@ -5,7 +5,7 @@ This repository contains my submission for **Task 1** of the MainCrafts Full Sta
 
 ## 🚀 Live Demo
 You can view the live deployment of this project here: 
-👉 **[https://github.com/akanksha-mishra13/maincrafts-landing-page.git]**
+👉 **[https://akanksha-mishra13.github.io/maincrafts-landing-page/]**
 
 ---
 
