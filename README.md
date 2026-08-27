@@ -197,10 +197,10 @@ Run using VS Code Live Server or any local server.
 
 # 👨‍💻 Author
 
-**Sanjay Kumar Mishra**
+**Akanksha Mishra**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourprofile
+- GitHub: https://github.com/akanksha-mishra13
+- LinkedIn: https://www.linkedin.com/in/akanksha-mishra13/
 
 ---
 
