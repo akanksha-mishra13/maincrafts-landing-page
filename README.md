@@ -161,21 +161,7 @@ Through these projects, I gained practical experience in:
 
 ---
 
-# 📷 Project Screenshots
 
-Add screenshots of your projects here.
-
-```bash
-screenshots/
-│
-├── task1-home.png
-├── task2-about.png
-├── task3-contact-form.png
-├── task4-dashboard.png
-└── task5-product-catalog.png
-```
-
----
 
 # 🚀 Getting Started
 
